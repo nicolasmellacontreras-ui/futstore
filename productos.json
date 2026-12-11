@@ -1,0 +1,554 @@
+{
+ "actualizado": "2026-12-11",
+ "productos": [
+  {
+   "id": "8q2yu4ujg6zu6aomcprk",
+   "nombre": "2026 Colo Colo Alternativa",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 3,
+    "M": 3,
+    "L": 1,
+    "XL": 2,
+    "2XL": 1,
+    "3XL": 1,
+    "4XL": 1
+   },
+   "fotos": [
+    "colocolo-alternativa"
+   ]
+  },
+  {
+   "id": "2026-u-de-chile-alternativa",
+   "nombre": "2026 U de Chile Alternativa",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "L": 2,
+    "XL": 2,
+    "2XL": 2
+   },
+   "fotos": [
+    "udechile-alternativa"
+   ]
+  },
+  {
+   "id": "2026-u-catolica-local",
+   "nombre": "2026 U Católica Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "M": 1,
+    "L": 2,
+    "XL": 1,
+    "16": 1
+   },
+   "fotos": [
+    "catolica-local"
+   ]
+  },
+  {
+   "id": "2026-boca-jrs-local",
+   "nombre": "2026 Boca Jrs Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "M": 1,
+    "L": 1,
+    "XL": 1,
+    "2XL": 1,
+    "16": 1
+   },
+   "fotos": [
+    "boca-local"
+   ]
+  },
+  {
+   "id": "26-27-real-madrid-local",
+   "nombre": "26/27 Real Madrid Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "M": 1,
+    "L": 1,
+    "XL": 1,
+    "2XL": 1
+   },
+   "fotos": [
+    "realmadrid-local"
+   ]
+  },
+  {
+   "id": "2026-u-de-chile-visita",
+   "nombre": "2026 U de Chile Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 2,
+    "M": 1,
+    "L": 1
+   },
+   "fotos": [
+    "udechile-visita"
+   ]
+  },
+  {
+   "id": "argentina-edicion-messi",
+   "nombre": "Argentina Edición Messi",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "XL": 1,
+    "2XL": 1,
+    "16": 1
+   },
+   "fotos": [
+    "argentina-messi",
+    "argentina-messi-espalda"
+   ]
+  },
+  {
+   "id": "barcelona-rosada",
+   "nombre": "Barcelona Rosada",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 2,
+    "M": 2
+   },
+   "fotos": [
+    "barcelona-rosada"
+   ]
+  },
+  {
+   "id": "ecuador-visita",
+   "nombre": "Ecuador Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "M": 1,
+    "L": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "ecuador-visita"
+   ]
+  },
+  {
+   "id": "u-de-chile-fluor",
+   "nombre": "U de Chile Fluor",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 2,
+    "XL": 1,
+    "2XL": 1
+   },
+   "fotos": [
+    "udechile-fluor"
+   ]
+  },
+  {
+   "id": "2026-u-catolica-alternativa",
+   "nombre": "2026 U Católica Alternativa",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "M": 1,
+    "L": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "catolica-alternativa"
+   ]
+  },
+  {
+   "id": "2026-u-catolica-visita",
+   "nombre": "2026 U Católica Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "M": 1,
+    "2XL": 1
+   },
+   "fotos": [
+    "catolica-visita"
+   ]
+  },
+  {
+   "id": "26-27-barcelona-local",
+   "nombre": "26/27 Barcelona Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "L": 1,
+    "XL": 1,
+    "16": 1
+   },
+   "fotos": [
+    "barcelona-local"
+   ]
+  },
+  {
+   "id": "barcelona-mamba-visita",
+   "nombre": "Barcelona Mamba Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "M": 2
+   },
+   "fotos": [
+    "barcelona-kobe"
+   ]
+  },
+  {
+   "id": "colombia-local",
+   "nombre": "Colombia Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "M": 1,
+    "L": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "colombia-local"
+   ]
+  },
+  {
+   "id": "ent-u-de-chile-con-cuello",
+   "nombre": "U de Chile Con Cuello",
+   "categoria": "Entrenamiento",
+   "precio": 24000,
+   "stock": {
+    "L": 1,
+    "XL": 2
+   },
+   "fotos": [
+    "udechile-concuello"
+   ]
+  },
+  {
+   "id": "inglaterra-palace",
+   "nombre": "Inglaterra Palace",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "L": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "inglaterra"
+   ]
+  },
+  {
+   "id": "venezuela-local",
+   "nombre": "Venezuela Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "M": 1,
+    "XL": 1,
+    "2XL": 1
+   },
+   "fotos": [
+    "venezuela"
+   ]
+  },
+  {
+   "id": "2026-argentina-local",
+   "nombre": "2026 Argentina Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "M": 1,
+    "L": 1
+   },
+   "fotos": [
+    "argentina-local"
+   ]
+  },
+  {
+   "id": "25-26-barcelona-local",
+   "nombre": "25/26 Barcelona Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "M": 1
+   },
+   "fotos": [
+    "barcelona-25-local"
+   ]
+  },
+  {
+   "id": "26-27-psg-local",
+   "nombre": "26/27 PSG Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "M": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "psg-local"
+   ]
+  },
+  {
+   "id": "26-27-real-madrid-alternativa",
+   "nombre": "26/27 Real Madrid Alternativa",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "3XL": 1
+   },
+   "fotos": [
+    "realmadrid-alternativa"
+   ]
+  },
+  {
+   "id": "3at4q63b48cj3zu1iath",
+   "nombre": "2026 Colo Colo Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "XL": 1,
+    "14": 1
+   },
+   "fotos": [
+    "colocolo-visita"
+   ]
+  },
+  {
+   "id": "alemania-manga-larga-local",
+   "nombre": "Alemania Manga Larga Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "alemania-manga-larga"
+   ]
+  },
+  {
+   "id": "brasil-jordan",
+   "nombre": "Brasil Jordan",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "M": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "brasil-jordan"
+   ]
+  },
+  {
+   "id": "colo-colo-arquero",
+   "nombre": "Colo Colo Arquero",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "L": 1,
+    "2XL": 1
+   },
+   "fotos": [
+    "colocolo-arquero"
+   ]
+  },
+  {
+   "id": "ent-barcelona-mamba-sin-mangas",
+   "nombre": "Barcelona Mamba Sin Mangas",
+   "categoria": "Entrenamiento",
+   "precio": 24000,
+   "stock": {
+    "L": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "barcelona-mamba-sinmangas"
+   ]
+  },
+  {
+   "id": "ngcxi3t6iypwupxul3ts",
+   "nombre": "2026 Colo Colo Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "14": 2
+   },
+   "fotos": [
+    "colocolo-local",
+    "colocolo-local-espalda"
+   ]
+  },
+  {
+   "id": "benfica",
+   "nombre": "Benfica",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "L": 1
+   },
+   "fotos": [
+    "benfica"
+   ]
+  },
+  {
+   "id": "brasil-azul",
+   "nombre": "Brasil Azul",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "XL": 1
+   },
+   "fotos": [
+    "brasil-azul"
+   ]
+  },
+  {
+   "id": "ecuador-local",
+   "nombre": "Ecuador Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "2XL": 1
+   },
+   "fotos": [
+    "ecuador"
+   ]
+  },
+  {
+   "id": "elche-negra",
+   "nombre": "Elche Negra",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "L": 1
+   },
+   "fotos": [
+    "elche"
+   ]
+  },
+  {
+   "id": "ent-real-madrid-sin-mangas",
+   "nombre": "Entrenamiento Real Madrid Sin Mangas",
+   "categoria": "Entrenamiento",
+   "precio": 24000,
+   "stock": {
+    "XL": 1
+   },
+   "fotos": [
+    "realmadrid-entrenamiento"
+   ]
+  },
+  {
+   "id": "irlanda-del-norte-blanca",
+   "nombre": "Irlanda del Norte Blanca",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "XL": 1
+   },
+   "fotos": [
+    "irlanda-del-norte"
+   ]
+  },
+  {
+   "id": "jamaica",
+   "nombre": "Jamaica",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "2XL": 1
+   },
+   "fotos": [
+    "jamaica"
+   ]
+  },
+  {
+   "id": "japon-local",
+   "nombre": "Japón Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "XL": 1
+   },
+   "fotos": [
+    "japon"
+   ]
+  },
+  {
+   "id": "marruecos-local",
+   "nombre": "Marruecos Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "L": 1
+   },
+   "fotos": [
+    "marruecos"
+   ]
+  },
+  {
+   "id": "real-madrid-naranja",
+   "nombre": "Real Madrid Naranja",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "L": 1
+   },
+   "fotos": [
+    "realmadrid-naranja"
+   ]
+  },
+  {
+   "id": "real-sociedad",
+   "nombre": "Real Sociedad",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "XL": 1
+   },
+   "fotos": [
+    "realsociedad"
+   ]
+  },
+  {
+   "id": "rowglo5yjnfkjik6fw32",
+   "nombre": "05/06 Barcelona Local",
+   "categoria": "Camisetas",
+   "precio": 26000,
+   "stock": {
+    "L": 1
+   },
+   "fotos": [
+    "barcelona-retro"
+   ]
+  },
+  {
+   "id": "uruguay-visita",
+   "nombre": "Uruguay Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "XL": 1
+   },
+   "fotos": [
+    "uruguay"
+   ]
+  }
+ ]
+}

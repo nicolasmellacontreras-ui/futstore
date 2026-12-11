@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FutStore — Todo para el fútbol</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Chakra+Petch:wght@400;500;600;700&display=swap">
+<style>
+  :root{color-scheme:dark;--lima:#c6f135;--cian:#22e6ff;--fondo:#05080f;--panel:#0d1422;--linea:#1f2d45;--texto:#e8f1ff;--gris:#8fa3c2;
+    --titulo:"Orbitron","Bahnschrift",sans-serif;--cuerpo:"Chakra Petch","Bahnschrift",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--cuerpo);background:var(--fondo);color:var(--texto);line-height:1.5}
+  .ancho{max-width:1100px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:5;background:#05080fd9;backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+  header .ancho{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap;padding-block:8px}
+  h1,h2,.logo,.precio{font-family:var(--titulo)}
+  .logo{font-weight:900;font-size:1.5rem;font-style:italic;letter-spacing:1px;text-transform:uppercase}
+  .logo span{color:var(--lima);text-shadow:0 0 14px #c6f13599}
+  nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  nav a{color:var(--texto);text-decoration:none;text-transform:uppercase;font-size:.9rem;letter-spacing:.1em}
+  nav a:hover{color:var(--cian);text-shadow:0 0 10px var(--cian)}
+  button,.boton{font-family:var(--cuerpo);font-size:1rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;border:0;padding:10px 20px;cursor:pointer;background:linear-gradient(90deg,var(--lima),var(--cian));color:#04101a;text-decoration:none;display:inline-block;
+    clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);transition:filter .2s}
+  button:hover,.boton:hover{filter:brightness(1.15)}
+  :focus-visible{outline:2px solid var(--cian);outline-offset:-4px}
+  .hero{position:relative;overflow:hidden;padding:96px 0 110px;border-bottom:2px solid var(--cian);box-shadow:0 0 30px #22e6ff55;
+    background:radial-gradient(circle at 85% 30%,#22e6ff38,transparent 45%),radial-gradient(circle at 10% 90%,#c6f1352b,transparent 40%),var(--fondo)}
+  .hero::after{content:"";position:absolute;left:-50%;right:-50%;bottom:0;height:60%;transform:perspective(300px) rotateX(55deg);transform-origin:bottom;
+    background:linear-gradient(#22e6ff55 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,#22e6ff55 1px,transparent 1px) 0 0/48px 48px;
+    -webkit-mask-image:linear-gradient(transparent,#000);mask-image:linear-gradient(transparent,#000)}
+  .hero .ancho{position:relative;z-index:1}
+  .hero h1{font-size:clamp(2rem,6vw,4.2rem);font-weight:900;line-height:1.1;max-width:14ch;margin-bottom:18px;text-transform:uppercase;
+    background:linear-gradient(90deg,#fff 30%,var(--cian),var(--lima));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px #22e6ff66)}
+  .hero p{font-size:1.2rem;max-width:45ch;margin-bottom:30px}
+  section{padding:56px 0;scroll-margin-top:68px}
+  h2{font-size:1.7rem;margin-bottom:22px;text-transform:uppercase;letter-spacing:.06em}
+  h2::after{content:"";display:block;width:70px;height:3px;margin-top:8px;background:linear-gradient(90deg,var(--lima),var(--cian));box-shadow:0 0 12px var(--cian)}
+  input,select{font:inherit;width:100%;padding:10px 12px;border:1px solid var(--linea);border-radius:4px;background:#070c16;color:var(--texto)}
+  input:focus,select:focus{border-color:var(--cian);box-shadow:0 0 12px #22e6ff55}
+  .filtros{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 26px}
+  .filtros button,.versiones button{background:#16223a;color:var(--texto)}
+  button[aria-pressed="true"]{background:linear-gradient(90deg,var(--lima),var(--cian))!important;color:#04101a}
+  .grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+  .producto{background:var(--panel);border:1px solid var(--linea);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}
+  .producto:hover{transform:translateY(-6px);border-color:var(--cian);box-shadow:0 0 26px #22e6ff55}
+  .foto{height:160px;display:grid;place-items:center;font-family:var(--titulo);font-size:3rem;font-weight:900;font-style:italic;color:#fff;text-shadow:0 0 20px #fff9;border-bottom:1px solid var(--linea)}
+  .info{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .info small{color:var(--cian);text-transform:uppercase;letter-spacing:.18em;font-size:.72rem}
+  .info h3{line-height:1.25;font-size:1.15rem;text-transform:uppercase}
+  .versiones{display:flex;gap:6px;flex-wrap:wrap}
+  .versiones button{padding:4px 10px;font-size:.78rem}
+  .precio{font-size:1.35rem;font-weight:800;margin-top:auto;color:var(--lima)}
+  .pista{color:#ff9d5c;font-size:.9rem;min-height:1.2em}
+  .pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  .pasos div{background:var(--panel);border:1px solid var(--linea);border-top:3px solid var(--cian);padding:22px}
+  footer{background:var(--panel);border-top:2px solid var(--lima);padding:44px 0}
+  footer a{color:var(--cian)}
+  dialog{background:var(--panel);color:var(--texto);border:1px solid var(--cian);box-shadow:0 0 40px #22e6ff55;padding:24px;width:min(460px,92vw);margin:auto}
+  dialog::backdrop{background:#000b;backdrop-filter:blur(4px)}
+  .linea{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--linea)}
+  .linea .botones{white-space:nowrap}
+  .linea button{padding:2px 12px;background:#16223a;color:var(--texto)}
+  .acciones{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.producto,.producto:hover{transition:none;transform:none}}
+  @media (max-width:640px){nav a{display:none}header .ancho{flex-wrap:nowrap}.hero{padding:56px 0 80px}}
+  .foto.con-foto{height:auto;aspect-ratio:10/13;position:relative}
+  .foto img{width:100%;height:100%;object-fit:cover}
+  .foto span{position:absolute;right:8px;bottom:8px;background:#05080fd0;color:var(--cian);font:600 .75rem var(--cuerpo);font-style:normal;text-shadow:none;padding:3px 8px;text-transform:uppercase}
+  .wsp{position:fixed;right:18px;bottom:18px;z-index:6;display:flex;align-items:center;gap:8px;background:#25d366;color:#04200f;font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:14px 20px;border-radius:999px;box-shadow:0 0 22px #25d36699}
+  .wsp:hover{filter:brightness(1.1)}
+  footer{padding-bottom:96px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="ancho">
+    <div class="logo">Fut<span>Store</span></div>
+    <nav>
+      <a href="#productos">Productos</a>
+      <a href="#comprar">Cómo comprar</a>
+      <a href="#contacto">Contacto</a>
+      <button id="abrir">Pedido (<span id="cuenta">0</span>)</button>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="ancho">
+    <h1>Todo para salir a la cancha</h1>
+    <p>Camisetas de clubes y selecciones. Elige tu talla y pide por WhatsApp.</p>
+    <a class="boton" href="#productos">Ver productos</a>
+  </div>
+</div>
+
+<section id="productos">
+  <div class="ancho">
+    <h2>Productos</h2>
+    <input id="buscar" type="search" placeholder="Buscar equipo o producto" aria-label="Buscar">
+    <div class="filtros" id="filtros"></div>
+    <div class="grilla" id="grilla"></div>
+    <p id="vacio" hidden>No encontramos nada con esa búsqueda.</p>
+  </div>
+</section>
+
+<section id="comprar">
+  <div class="ancho">
+    <h2>Cómo comprar</h2>
+    <div class="pasos">
+      <div><h3>1. Elige</h3><p>Escoge tus productos y tallas.</p></div>
+      <div><h3>2. Envía</h3><p>Manda tu pedido por WhatsApp con un clic.</p></div>
+      <div><h3>3. Coordina</h3><p>Confirmamos stock, pago y entrega.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contacto">
+  <div class="ancho">
+    <h2>Contacto</h2>
+    <p>WhatsApp: <a href="https://wa.me/56974756623" target="_blank" rel="noopener">+56 9 7475 6623</a></p>
+    <p>Instagram: <a href="https://www.instagram.com/fut.store23/" target="_blank" rel="noopener">@fut.store23</a></p>
+  </div>
+</footer>
+
+<a class="wsp" href="https://wa.me/56974756623?text=Hola%20FutStore%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>
+  <span>WhatsApp</span>
+</a>
+<dialog id="pedido">
+  <h2>Tu pedido</h2>
+  <div id="lineas"></div>
+  <p class="precio" id="total"></p>
+  <div class="acciones">
+    <button id="enviar">Enviar por WhatsApp</button>
+    <button id="cerrar">Seguir mirando</button>
+  </div>
+</dialog>
+
+<script>
+  // Fotos incluidas dentro de la pagina (originales en la carpeta fotos)
+  const IMG = {
+"realmadrid-entrenamiento":"fotos/realmadrid-entrenamiento.jpg",
+"barcelona-kobe":"fotos/barcelona-kobe.jpg",
+"barcelona-turquesa":"fotos/barcelona-turquesa.jpg",
+"barcelona-zigzag":"fotos/barcelona-zigzag.jpg",
+"realmadrid-dorada":"fotos/realmadrid-dorada.jpg",
+"venezuela":"fotos/venezuela.jpg",
+"ecuador":"fotos/ecuador.jpg",
+"river-local":"fotos/river-local.jpg",
+"brasil-azul":"fotos/brasil-azul.jpg",
+"realsociedad":"fotos/realsociedad.jpg",
+"uruguay":"fotos/uruguay.jpg",
+"benfica":"fotos/benfica.jpg",
+"elche":"fotos/elche.jpg",
+"inglaterra":"fotos/inglaterra.jpg",
+"irlanda-del-norte":"fotos/irlanda-del-norte.jpg",
+"psg-local":"fotos/psg-local.jpg",
+"jamaica":"fotos/jamaica.jpg",
+"argentina-messi-espalda":"fotos/argentina-messi-espalda.jpg",
+"argentina-messi":"fotos/argentina-messi.jpg",
+"barcelona-alternativa":"fotos/barcelona-alternativa.jpg",
+"barcelona-entrenamiento-lila":"fotos/barcelona-entrenamiento-lila.jpg",
+"barcelona-entrenamiento-morada":"fotos/barcelona-entrenamiento-morada.jpg",
+"barcelona-local":"fotos/barcelona-local.jpg",
+"barcelona-retro":"fotos/barcelona-retro.jpg",
+"boca-local":"fotos/boca-local.jpg",
+"brasil-entrenamiento":"fotos/brasil-entrenamiento.jpg",
+"brasil-visita":"fotos/brasil-visita.jpg",
+"colocolo-alternativa":"fotos/colocolo-alternativa.jpg",
+"colocolo-arquero":"fotos/colocolo-arquero.jpg",
+"colocolo-local-espalda":"fotos/colocolo-local-espalda.jpg",
+"colocolo-local":"fotos/colocolo-local.jpg",
+"colocolo-visita":"fotos/colocolo-visita.jpg",
+"japon":"fotos/japon.jpg",
+"marruecos":"fotos/marruecos.jpg",
+"milan-alternativa":"fotos/milan-alternativa.jpg",
+"realmadrid-local":"fotos/realmadrid-local.jpg",
+"realmadrid-naranja":"fotos/realmadrid-naranja.jpg",
+"realmadrid-visita":"fotos/realmadrid-visita.jpg",
+"udechile-visita":"fotos/udechile-visita.jpg"
+  };
+</script>
+
+<script>
+  const WHATSAPP = "56974756623";
+  const $ = id => document.getElementById(id);
+  // Los productos salen de productos.json (generado desde el stock de Caja FUT).
+  // Solo aparecen los que tienen stock y foto; cada talla muestra lo que queda.
+  const adaptar = p => ({nombre:p.nombre, categoria:p.categoria, precio:p.precio, stock:p.stock,
+    fotos:{"":p.fotos}, versiones:null, opciones:{Talla:Object.keys(p.stock)}});
+  function iniciar(ITEMS){
+  const plata = n => n === null ? "Consultar precio" : "$" + n.toLocaleString("es-CL");
+  const COLORES = ["#0f5c4a,#0a1830","#5b2a9d,#0a1830","#0b5f8a,#0a1830","#8a1f5c,#0a1830","#9a4a12,#0a1830","#2b3fb0,#0a1830"];
+  const ICONOS = {Zapatos:"👟", Balones:"⚽", Accesorios:"🎒"};
+  const carro = new Map();
+  let categoria = "Todos";
+
+  function crear(etiqueta, texto, clase){
+    const e = document.createElement(etiqueta);
+    if (texto) e.textContent = texto;
+    if (clase) e.className = clase;
+    return e;
+  }
+
+  // Las tarjetas se crean una sola vez para no perder la talla elegida al filtrar
+  const tarjetas = ITEMS.map((item, i) => {
+    const tarjeta = crear("article", "", "producto");
+    const iniciales = item.nombre.split(" ").slice(0, -1).filter(p => p !== "de").map(p => p[0]).join("").slice(0, 3);
+    const foto = crear("div", ICONOS[item.categoria] || iniciales || item.nombre[0], "foto");
+    foto.style.background = "linear-gradient(135deg," + COLORES[i % COLORES.length] + ")";
+    const info = crear("div", "", "info");
+    info.append(crear("small", item.categoria), crear("h3", item.nombre));
+
+    let version = item.versiones ? (item.versiones.find(v => item.fotos && item.fotos[v]) || item.versiones[0]) : "";
+    let vista = 0;
+    const marca = foto.textContent, fondo = foto.style.background;
+    function pintarFoto(){
+      const lista = (item.fotos && item.fotos[version]) || [];
+      foto.classList.toggle("con-foto", lista.length > 0);
+      foto.style.cursor = lista.length > 1 ? "pointer" : "";
+      if (!lista.length){ foto.replaceChildren(marca); foto.style.background = fondo; return; }
+      const img = crear("img");
+      const clave = lista[vista % lista.length];
+      img.src = IMG[clave] || "fotos/" + clave + ".jpg";
+      img.alt = [item.nombre, version].join(" ").trim();
+      img.loading = "lazy";
+      foto.replaceChildren(img);
+      if (lista.length > 1) foto.append(crear("span", "Ver " + (vista % 2 ? "frente" : "espalda")));
+    }
+    foto.onclick = () => { vista++; pintarFoto(); };
+    pintarFoto();
+    if (item.versiones){
+      const grupo = crear("div", "", "versiones");
+      grupo.append(...item.versiones.map(v => {
+        const b = crear("button", v);
+        b.setAttribute("aria-pressed", v === version);
+        b.onclick = () => {
+          version = v; vista = 0; pintarFoto();
+          for (const x of grupo.children) x.setAttribute("aria-pressed", x === b);
+        };
+        return b;
+      }));
+      info.append(grupo);
+    }
+
+    const [etiqueta, valores] = Object.entries(item.opciones)[0];
+    const selector = crear("select");
+    selector.setAttribute("aria-label", etiqueta + " de " + item.nombre);
+    selector.append(new Option("Elige " + etiqueta.toLowerCase(), ""), ...valores.map(v => {
+      const q = item.stock ? item.stock[v] : 0;
+      const talla = /^\d+$/.test(v) && item.categoria !== "Zapatos" ? v + " (niño)" : v;
+      return new Option(q === 1 ? talla + " · última unidad" : q > 1 && q <= 3 ? talla + " · quedan " + q : talla, v);
+    }));
+
+    const pista = crear("p", "", "pista");
+    const boton = crear("button", "Agregar");
+    selector.onchange = () => pista.textContent = "";
+    boton.onclick = () => {
+      if (!selector.value) return pista.textContent = "Primero elige " + etiqueta.toLowerCase() + ".";
+      const nombre = [item.nombre, version].filter(Boolean).join(" ") + " (" + etiqueta.toLowerCase() + " " + selector.value + ")";
+      const max = item.stock ? item.stock[selector.value] : 0;
+      if (max && (carro.get(nombre)?.n || 0) >= max) return pista.textContent = max === 1 ? "Solo queda 1 en esa talla." : "Solo quedan " + max + " en esa talla.";
+      pista.textContent = "";
+      cambiar(nombre, item.precio, 1, max);
+    };
+    info.append(crear("p", plata(item.precio), "precio"), selector, boton, pista);
+    tarjeta.append(foto, info);
+    $("grilla").append(tarjeta);
+    return {item, tarjeta};
+  });
+
+  const limpio = t => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
+  function filtrar(){
+    const q = limpio($("buscar").value.trim());
+    let visibles = 0;
+    for (const {item, tarjeta} of tarjetas){
+      const ver = (categoria === "Todos" || item.categoria === categoria) && limpio(item.nombre).includes(q);
+      tarjeta.style.display = ver ? "" : "none";
+      if (ver) visibles++;
+    }
+    $("vacio").hidden = visibles > 0;
+    for (const b of $("filtros").children) b.setAttribute("aria-pressed", b.textContent === categoria);
+  }
+
+  function cambiar(nombre, precio, cuanto, max){
+    const linea = carro.get(nombre) || {precio, n:0, max};
+    linea.n += cuanto;
+    linea.n > 0 ? carro.set(nombre, linea) : carro.delete(nombre);
+    pintarPedido();
+  }
+
+  function textoTotal(){
+    const suma = [...carro.values()].reduce((s, l) => s + (l.precio || 0) * l.n, 0);
+    const porConsultar = [...carro.values()].some(l => l.precio === null);
+    return "Total: " + plata(suma) + (porConsultar ? " + productos por consultar" : "");
+  }
+
+  function pintarPedido(){
+    $("cuenta").textContent = [...carro.values()].reduce((a, l) => a + l.n, 0);
+    $("lineas").replaceChildren(...[...carro].map(([nombre, l]) => {
+      const fila = crear("div", "", "linea");
+      const controles = crear("span", "", "botones");
+      const menos = crear("button", "−"), mas = crear("button", "+");
+      menos.onclick = () => cambiar(nombre, l.precio, -1);
+      mas.onclick = () => { if (!l.max || l.n < l.max) cambiar(nombre, l.precio, 1, l.max); };
+      controles.append(menos, " " + l.n + " ", mas);
+      fila.append(crear("span", nombre), controles);
+      return fila;
+    }));
+    if (!carro.size) $("lineas").append(crear("p", "Todavía no agregas productos."));
+    $("total").textContent = textoTotal();
+    $("enviar").disabled = !carro.size;
+    $("enviar").style.opacity = carro.size ? 1 : .5;
+  }
+
+  $("filtros").append(...["Todos", ...new Set(ITEMS.map(p => p.categoria))].map(c => {
+    const b = crear("button", c);
+    b.onclick = () => { categoria = c; filtrar(); };
+    return b;
+  }));
+
+  if ($("filtros").children.length <= 2) $("filtros").style.visibility = "hidden";
+  $("buscar").oninput = filtrar;
+  $("abrir").onclick = () => $("pedido").showModal();
+  $("cerrar").onclick = () => $("pedido").close();
+  $("enviar").onclick = () => {
+    const texto = "Hola FutStore, quiero pedir:\n" +
+      [...carro].map(([nombre, l]) => `• ${l.n} x ${nombre}`).join("\n") +
+      "\n" + textoTotal();
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
+  };
+
+  filtrar();
+  pintarPedido();
+  }
+  fetch("productos.json", {cache:"no-cache"})
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => iniciar(d.productos.map(adaptar)))
+    .catch(() => { $("vacio").textContent = "No pudimos cargar los productos. Escríbenos por WhatsApp."; $("vacio").hidden = false; });
+</script>
+</body>
+</html>
