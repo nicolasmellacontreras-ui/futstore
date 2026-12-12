@@ -550,7 +550,8 @@
   },
   {
    "id": "zap-adidas-f50-league-fg-negro-amarillo",
-   "nombre": "Adidas F50 League FG negro/amarillo",
+   "nombre": "Adidas F50 League FG",
+   "variante": "negro/amarillo",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
@@ -569,7 +570,8 @@
   },
   {
    "id": "zap-adidas-f50-messi-league-fg-blanco-celeste-rosado",
-   "nombre": "Adidas F50 Messi League FG blanco/celeste/rosado",
+   "nombre": "Adidas F50 Messi League FG",
+   "variante": "blanco/celeste/rosado",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
@@ -588,7 +590,8 @@
   },
   {
    "id": "zap-adidas-f50-league-rosado-negro",
-   "nombre": "Adidas F50 League rosado/negro",
+   "nombre": "Adidas F50 League",
+   "variante": "rosado/negro",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
@@ -611,7 +614,8 @@
   },
   {
    "id": "zap-adidas-f50-league-blanco-rojo-amarillo",
-   "nombre": "Adidas F50 League blanco/rojo/amarillo",
+   "nombre": "Adidas F50 League",
+   "variante": "blanco/rojo/amarillo",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
@@ -626,7 +630,8 @@
   },
   {
    "id": "zap-adidas-f50-league-negro-total",
-   "nombre": "Adidas F50 League negro total",
+   "nombre": "Adidas F50 League",
+   "variante": "negro total",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
@@ -641,7 +646,8 @@
   },
   {
    "id": "zap-adidas-predator-league-ft-naranja-azul",
-   "nombre": "Adidas Predator League FT naranja/azul",
+   "nombre": "Adidas Predator League FT",
+   "variante": "naranja/azul",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
@@ -658,7 +664,8 @@
   },
   {
    "id": "zap-adidas-predator-league-ft-rosado-negro",
-   "nombre": "Adidas Predator League FT rosado/negro",
+   "nombre": "Adidas Predator League FT",
+   "variante": "rosado/negro",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
@@ -673,7 +680,8 @@
   },
   {
    "id": "zap-adidas-predator-league-ft-blanco-rosado-amarillo",
-   "nombre": "Adidas Predator League FT blanco/rosado/amarillo",
+   "nombre": "Adidas Predator League FT",
+   "variante": "blanco/rosado/amarillo",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
@@ -688,7 +696,8 @@
   },
   {
    "id": "zap-adidas-predator-league-ft-gris-azul-amarillo",
-   "nombre": "Adidas Predator League FT gris/azul/amarillo",
+   "nombre": "Adidas Predator League FT",
+   "variante": "gris/azul/amarillo",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
@@ -703,7 +712,8 @@
   },
   {
    "id": "zap-adidas-predator-league-laceless-naranja-azul",
-   "nombre": "Adidas Predator League Laceless naranja/azul",
+   "nombre": "Adidas Predator League Laceless",
+   "variante": "naranja/azul",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
@@ -720,7 +730,8 @@
   },
   {
    "id": "zap-adidas-predator-league-rojo-blanco",
-   "nombre": "Adidas Predator League rojo/blanco",
+   "nombre": "Adidas Predator League",
+   "variante": "rojo/blanco",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
@@ -737,7 +748,8 @@
   },
   {
    "id": "zap-adidas-predator-league-negro",
-   "nombre": "Adidas Predator League negro",
+   "nombre": "Adidas Predator League",
+   "variante": "negro",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
@@ -752,7 +764,8 @@
   },
   {
    "id": "zap-adidas-predator-league-azul-blanco-naranjo",
-   "nombre": "Adidas Predator League azul/blanco/naranjo",
+   "nombre": "Adidas Predator League",
+   "variante": "azul/blanco/naranjo",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
@@ -767,7 +780,8 @@
   },
   {
    "id": "zap-adidas-copa-pure-league-blanco-negro-rojo",
-   "nombre": "Adidas Copa Pure League blanco/negro/rojo",
+   "nombre": "Adidas Copa Pure League",
+   "variante": "blanco/negro/rojo",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
@@ -788,7 +802,8 @@
   },
   {
    "id": "zap-nike-phantom-gx-2-academy-azul-marino-coral",
-   "nombre": "Nike Phantom GX 2 Academy azul marino/coral",
+   "nombre": "Nike Phantom GX 2 Academy",
+   "variante": "azul marino/coral",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
@@ -805,7 +820,8 @@
   },
   {
    "id": "zap-nike-phantom-elite-rosado-blanco",
-   "nombre": "Nike Phantom Elite rosado/blanco",
+   "nombre": "Nike Phantom Elite",
+   "variante": "rosado/blanco",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
@@ -820,7 +836,8 @@
   },
   {
    "id": "zap-nike-mercurial-vapor-elite-rojo-dorado",
-   "nombre": "Nike Mercurial Vapor Elite rojo/dorado",
+   "nombre": "Nike Mercurial Vapor Elite",
+   "variante": "rojo/dorado",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
@@ -835,7 +852,8 @@
   },
   {
    "id": "zap-nike-mercurial-cr7-rojo-plateado",
-   "nombre": "Nike Mercurial CR7 rojo/plateado",
+   "nombre": "Nike Mercurial CR7",
+   "variante": "rojo/plateado",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {

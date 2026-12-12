@@ -190,7 +190,7 @@
   // Los productos salen de productos.json (generado desde el stock de Caja FUT).
   // Solo aparecen los que tienen stock y foto; cada talla muestra lo que queda.
   const adaptar = p => ({nombre:p.nombre, categoria:p.categoria, precio:p.precio, stock:p.stock,
-    fotos:{"":p.fotos}, etiquetas:p.etiquetas || {}, versiones:null, opciones:{Talla:Object.keys(p.stock)}});
+    fotos:{"":p.fotos}, etiquetas:p.etiquetas || {}, variante:p.variante || "", versiones:null, opciones:{Talla:Object.keys(p.stock)}});
   function iniciar(ITEMS){
   const plata = n => n === null ? "Consultar precio" : "$" + n.toLocaleString("es-CL");
   const COLORES = ["#0f5c4a,#0a1830","#5b2a9d,#0a1830","#0b5f8a,#0a1830","#8a1f5c,#0a1830","#9a4a12,#0a1830","#2b3fb0,#0a1830"];
@@ -261,7 +261,7 @@
     selector.onchange = () => pista.textContent = "";
     boton.onclick = () => {
       if (!selector.value) return pista.textContent = "Primero elige " + etiqueta.toLowerCase() + ".";
-      const nombre = [item.nombre, version].filter(Boolean).join(" ") + " (" + etiqueta.toLowerCase() + " " + selector.value + ")";
+      const nombre = [item.nombre, item.variante, version].filter(Boolean).join(" ") + " (" + etiqueta.toLowerCase() + " " + selector.value + ")";
       const max = item.stock ? item.stock[selector.value] : 0;
       if (max && (carro.get(nombre)?.n || 0) >= max) return pista.textContent = max === 1 ? "Solo queda 1 en esa talla." : "Solo quedan " + max + " en esa talla.";
       pista.textContent = "";
@@ -279,7 +279,7 @@
     const q = limpio($("buscar").value.trim());
     let visibles = 0;
     for (const {item, tarjeta} of tarjetas){
-      const ver = (categoria === "Todos" || item.categoria === categoria) && limpio(item.nombre).includes(q);
+      const ver = (categoria === "Todos" || item.categoria === categoria) && limpio(item.nombre + " " + (item.variante || "")).includes(q);
       tarjeta.style.display = ver ? "" : "none";
       if (ver) visibles++;
     }
