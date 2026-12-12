@@ -2,6 +2,94 @@
  "actualizado": "2026-12-12",
  "productos": [
   {
+   "id": "2026-u-de-chile-visita",
+   "nombre": "2026 U de Chile Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 2,
+    "M": 1,
+    "L": 1
+   },
+   "fotos": [
+    "udechile-visita"
+   ],
+   "grupo": "U de Chile"
+  },
+  {
+   "id": "2026-u-de-chile-alternativa",
+   "nombre": "2026 U de Chile Alternativa",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "L": 2,
+    "XL": 2,
+    "2XL": 2
+   },
+   "fotos": [
+    "udechile-alternativa"
+   ],
+   "grupo": "U de Chile"
+  },
+  {
+   "id": "u-de-chile-fluor",
+   "nombre": "U de Chile Fluor",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 2,
+    "XL": 1,
+    "2XL": 1
+   },
+   "fotos": [
+    "udechile-fluor"
+   ],
+   "grupo": "U de Chile"
+  },
+  {
+   "id": "ent-u-de-chile-con-cuello",
+   "nombre": "U de Chile Con Cuello",
+   "categoria": "Entrenamiento",
+   "precio": 24000,
+   "stock": {
+    "L": 1,
+    "XL": 2
+   },
+   "fotos": [
+    "udechile-concuello"
+   ],
+   "grupo": "U de Chile"
+  },
+  {
+   "id": "ngcxi3t6iypwupxul3ts",
+   "nombre": "2026 Colo Colo Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "14": 1
+   },
+   "fotos": [
+    "colocolo-local",
+    "colocolo-local-espalda"
+   ],
+   "grupo": "Colo Colo"
+  },
+  {
+   "id": "3at4q63b48cj3zu1iath",
+   "nombre": "2026 Colo Colo Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "XL": 1,
+    "14": 1
+   },
+   "fotos": [
+    "colocolo-visita"
+   ],
+   "grupo": "Colo Colo"
+  },
+  {
    "id": "8q2yu4ujg6zu6aomcprk",
    "nombre": "2026 Colo Colo Alternativa",
    "categoria": "Camisetas",
@@ -17,22 +105,106 @@
    },
    "fotos": [
     "colocolo-alternativa"
-   ]
+   ],
+   "grupo": "Colo Colo"
   },
   {
-   "id": "2026-u-de-chile-alternativa",
-   "nombre": "2026 U de Chile Alternativa",
+   "id": "colo-colo-arquero",
+   "nombre": "Colo Colo Arquero",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "L": 1,
+    "2XL": 1
+   },
+   "fotos": [
+    "colocolo-arquero"
+   ],
+   "grupo": "Colo Colo"
+  },
+  {
+   "id": "26-27-barcelona-local",
+   "nombre": "26/27 Barcelona Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "L": 1,
+    "XL": 1,
+    "16": 1
+   },
+   "fotos": [
+    "barcelona-local"
+   ],
+   "grupo": "Barcelona"
+  },
+  {
+   "id": "rowglo5yjnfkjik6fw32",
+   "nombre": "05/06 Barcelona Local",
+   "categoria": "Camisetas",
+   "precio": 26000,
+   "stock": {
+    "L": 1
+   },
+   "fotos": [
+    "barcelona-retro"
+   ],
+   "grupo": "Barcelona"
+  },
+  {
+   "id": "25-26-barcelona-local",
+   "nombre": "25/26 Barcelona Local",
    "categoria": "Camisetas",
    "precio": 24000,
    "stock": {
     "S": 1,
-    "L": 2,
-    "XL": 2,
-    "2XL": 2
+    "M": 1
    },
    "fotos": [
-    "udechile-alternativa"
-   ]
+    "barcelona-25-local"
+   ],
+   "grupo": "Barcelona"
+  },
+  {
+   "id": "barcelona-mamba-visita",
+   "nombre": "Barcelona Mamba Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "M": 2
+   },
+   "fotos": [
+    "barcelona-kobe"
+   ],
+   "grupo": "Barcelona"
+  },
+  {
+   "id": "barcelona-rosada",
+   "nombre": "Barcelona Rosada",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 2,
+    "M": 2
+   },
+   "fotos": [
+    "barcelona-rosada"
+   ],
+   "grupo": "Barcelona"
+  },
+  {
+   "id": "ent-barcelona-mamba-sin-mangas",
+   "nombre": "Barcelona Mamba Sin Mangas",
+   "categoria": "Entrenamiento",
+   "precio": 24000,
+   "stock": {
+    "L": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "barcelona-mamba-sinmangas"
+   ],
+   "grupo": "Barcelona"
   },
   {
    "id": "2026-u-catolica-local",
@@ -48,36 +220,38 @@
    },
    "fotos": [
     "catolica-local"
-   ]
+   ],
+   "grupo": "U Católica"
   },
   {
-   "id": "2026-boca-jrs-local",
-   "nombre": "2026 Boca Jrs Local",
+   "id": "2026-u-catolica-visita",
+   "nombre": "2026 U Católica Visita",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "M": 1,
+    "2XL": 1
+   },
+   "fotos": [
+    "catolica-visita"
+   ],
+   "grupo": "U Católica"
+  },
+  {
+   "id": "2026-u-catolica-alternativa",
+   "nombre": "2026 U Católica Alternativa",
    "categoria": "Camisetas",
    "precio": 24000,
    "stock": {
     "M": 1,
-    "XL": 1,
-    "2XL": 1,
-    "16": 1
+    "L": 1,
+    "XL": 1
    },
    "fotos": [
-    "boca-local"
-   ]
-  },
-  {
-   "id": "2026-u-de-chile-visita",
-   "nombre": "2026 U de Chile Visita",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "S": 2,
-    "M": 1,
-    "L": 1
-   },
-   "fotos": [
-    "udechile-visita"
-   ]
+    "catolica-alternativa"
+   ],
+   "grupo": "U Católica"
   },
   {
    "id": "26-27-real-madrid-local",
@@ -92,7 +266,62 @@
    },
    "fotos": [
     "realmadrid-local"
-   ]
+   ],
+   "grupo": "Real Madrid"
+  },
+  {
+   "id": "26-27-real-madrid-alternativa",
+   "nombre": "26/27 Real Madrid Alternativa",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "3XL": 1
+   },
+   "fotos": [
+    "realmadrid-alternativa"
+   ],
+   "grupo": "Real Madrid"
+  },
+  {
+   "id": "real-madrid-naranja",
+   "nombre": "Real Madrid Naranja",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "L": 1
+   },
+   "fotos": [
+    "realmadrid-naranja"
+   ],
+   "grupo": "Real Madrid"
+  },
+  {
+   "id": "ent-real-madrid-sin-mangas",
+   "nombre": "Entrenamiento Real Madrid Sin Mangas",
+   "categoria": "Entrenamiento",
+   "precio": 24000,
+   "stock": {
+    "XL": 1
+   },
+   "fotos": [
+    "realmadrid-entrenamiento"
+   ],
+   "grupo": "Real Madrid"
+  },
+  {
+   "id": "2026-argentina-local",
+   "nombre": "2026 Argentina Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "M": 1,
+    "L": 1
+   },
+   "fotos": [
+    "argentina-local"
+   ],
+   "grupo": "Argentina"
   },
   {
    "id": "argentina-edicion-messi",
@@ -108,20 +337,21 @@
    "fotos": [
     "argentina-messi",
     "argentina-messi-espalda"
-   ]
+   ],
+   "grupo": "Argentina"
   },
   {
-   "id": "barcelona-rosada",
-   "nombre": "Barcelona Rosada",
+   "id": "ecuador-local",
+   "nombre": "Ecuador Local",
    "categoria": "Camisetas",
    "precio": 24000,
    "stock": {
-    "S": 2,
-    "M": 2
+    "2XL": 1
    },
    "fotos": [
-    "barcelona-rosada"
-   ]
+    "ecuador"
+   ],
+   "grupo": "Ecuador"
   },
   {
    "id": "ecuador-visita",
@@ -136,76 +366,51 @@
    },
    "fotos": [
     "ecuador-visita"
-   ]
+   ],
+   "grupo": "Ecuador"
   },
   {
-   "id": "u-de-chile-fluor",
-   "nombre": "U de Chile Fluor",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "S": 2,
-    "XL": 1,
-    "2XL": 1
-   },
-   "fotos": [
-    "udechile-fluor"
-   ]
-  },
-  {
-   "id": "2026-u-catolica-alternativa",
-   "nombre": "2026 U Católica Alternativa",
+   "id": "2026-boca-jrs-local",
+   "nombre": "2026 Boca Jrs Local",
    "categoria": "Camisetas",
    "precio": 24000,
    "stock": {
     "M": 1,
-    "L": 1,
-    "XL": 1
-   },
-   "fotos": [
-    "catolica-alternativa"
-   ]
-  },
-  {
-   "id": "2026-u-catolica-visita",
-   "nombre": "2026 U Católica Visita",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "S": 1,
-    "M": 1,
-    "2XL": 1
-   },
-   "fotos": [
-    "catolica-visita"
-   ]
-  },
-  {
-   "id": "26-27-barcelona-local",
-   "nombre": "26/27 Barcelona Local",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "L": 1,
     "XL": 1,
+    "2XL": 1,
     "16": 1
    },
    "fotos": [
-    "barcelona-local"
-   ]
+    "boca-local"
+   ],
+   "grupo": "Boca"
   },
   {
-   "id": "barcelona-mamba-visita",
-   "nombre": "Barcelona Mamba Visita",
+   "id": "brasil-azul",
+   "nombre": "Brasil Azul",
    "categoria": "Camisetas",
    "precio": 24000,
    "stock": {
-    "S": 1,
-    "M": 2
+    "XL": 1
    },
    "fotos": [
-    "barcelona-kobe"
-   ]
+    "brasil-azul"
+   ],
+   "grupo": "Brasil"
+  },
+  {
+   "id": "brasil-jordan",
+   "nombre": "Brasil Jordan",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "M": 1,
+    "XL": 1
+   },
+   "fotos": [
+    "brasil-jordan"
+   ],
+   "grupo": "Brasil"
   },
   {
    "id": "colombia-local",
@@ -219,20 +424,8 @@
    },
    "fotos": [
     "colombia-local"
-   ]
-  },
-  {
-   "id": "ent-u-de-chile-con-cuello",
-   "nombre": "U de Chile Con Cuello",
-   "categoria": "Entrenamiento",
-   "precio": 24000,
-   "stock": {
-    "L": 1,
-    "XL": 2
-   },
-   "fotos": [
-    "udechile-concuello"
-   ]
+   ],
+   "grupo": "Colombia"
   },
   {
    "id": "inglaterra-palace",
@@ -246,7 +439,8 @@
    },
    "fotos": [
     "inglaterra"
-   ]
+   ],
+   "grupo": "Inglaterra"
   },
   {
    "id": "venezuela-local",
@@ -260,72 +454,8 @@
    },
    "fotos": [
     "venezuela"
-   ]
-  },
-  {
-   "id": "2026-argentina-local",
-   "nombre": "2026 Argentina Local",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "M": 1,
-    "L": 1
-   },
-   "fotos": [
-    "argentina-local"
-   ]
-  },
-  {
-   "id": "25-26-barcelona-local",
-   "nombre": "25/26 Barcelona Local",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "S": 1,
-    "M": 1
-   },
-   "fotos": [
-    "barcelona-25-local"
-   ]
-  },
-  {
-   "id": "26-27-psg-local",
-   "nombre": "26/27 PSG Local",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "M": 1,
-    "XL": 1
-   },
-   "fotos": [
-    "psg-local"
-   ]
-  },
-  {
-   "id": "26-27-real-madrid-alternativa",
-   "nombre": "26/27 Real Madrid Alternativa",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "S": 1,
-    "3XL": 1
-   },
-   "fotos": [
-    "realmadrid-alternativa"
-   ]
-  },
-  {
-   "id": "3at4q63b48cj3zu1iath",
-   "nombre": "2026 Colo Colo Visita",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "XL": 1,
-    "14": 1
-   },
-   "fotos": [
-    "colocolo-visita"
-   ]
+   ],
+   "grupo": "Venezuela"
   },
   {
    "id": "alemania-manga-larga-local",
@@ -338,11 +468,12 @@
    },
    "fotos": [
     "alemania-manga-larga"
-   ]
+   ],
+   "grupo": "Alemania"
   },
   {
-   "id": "brasil-jordan",
-   "nombre": "Brasil Jordan",
+   "id": "26-27-psg-local",
+   "nombre": "26/27 PSG Local",
    "categoria": "Camisetas",
    "precio": 24000,
    "stock": {
@@ -350,34 +481,9 @@
     "XL": 1
    },
    "fotos": [
-    "brasil-jordan"
-   ]
-  },
-  {
-   "id": "colo-colo-arquero",
-   "nombre": "Colo Colo Arquero",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "L": 1,
-    "2XL": 1
-   },
-   "fotos": [
-    "colocolo-arquero"
-   ]
-  },
-  {
-   "id": "ent-barcelona-mamba-sin-mangas",
-   "nombre": "Barcelona Mamba Sin Mangas",
-   "categoria": "Entrenamiento",
-   "precio": 24000,
-   "stock": {
-    "L": 1,
-    "XL": 1
-   },
-   "fotos": [
-    "barcelona-mamba-sinmangas"
-   ]
+    "psg-local"
+   ],
+   "grupo": "PSG"
   },
   {
    "id": "benfica",
@@ -389,31 +495,8 @@
    },
    "fotos": [
     "benfica"
-   ]
-  },
-  {
-   "id": "brasil-azul",
-   "nombre": "Brasil Azul",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "XL": 1
-   },
-   "fotos": [
-    "brasil-azul"
-   ]
-  },
-  {
-   "id": "ecuador-local",
-   "nombre": "Ecuador Local",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "2XL": 1
-   },
-   "fotos": [
-    "ecuador"
-   ]
+   ],
+   "grupo": "Benfica"
   },
   {
    "id": "elche-negra",
@@ -425,19 +508,8 @@
    },
    "fotos": [
     "elche"
-   ]
-  },
-  {
-   "id": "ent-real-madrid-sin-mangas",
-   "nombre": "Entrenamiento Real Madrid Sin Mangas",
-   "categoria": "Entrenamiento",
-   "precio": 24000,
-   "stock": {
-    "XL": 1
-   },
-   "fotos": [
-    "realmadrid-entrenamiento"
-   ]
+   ],
+   "grupo": "Elche"
   },
   {
    "id": "irlanda-del-norte-blanca",
@@ -449,7 +521,8 @@
    },
    "fotos": [
     "irlanda-del-norte"
-   ]
+   ],
+   "grupo": "Irlanda del Norte"
   },
   {
    "id": "jamaica",
@@ -461,7 +534,8 @@
    },
    "fotos": [
     "jamaica"
-   ]
+   ],
+   "grupo": "Jamaica"
   },
   {
    "id": "japon-local",
@@ -473,7 +547,8 @@
    },
    "fotos": [
     "japon"
-   ]
+   ],
+   "grupo": "Japón"
   },
   {
    "id": "marruecos-local",
@@ -485,32 +560,8 @@
    },
    "fotos": [
     "marruecos"
-   ]
-  },
-  {
-   "id": "ngcxi3t6iypwupxul3ts",
-   "nombre": "2026 Colo Colo Local",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "14": 1
-   },
-   "fotos": [
-    "colocolo-local",
-    "colocolo-local-espalda"
-   ]
-  },
-  {
-   "id": "real-madrid-naranja",
-   "nombre": "Real Madrid Naranja",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "L": 1
-   },
-   "fotos": [
-    "realmadrid-naranja"
-   ]
+   ],
+   "grupo": "Marruecos"
   },
   {
    "id": "real-sociedad",
@@ -522,19 +573,8 @@
    },
    "fotos": [
     "realsociedad"
-   ]
-  },
-  {
-   "id": "rowglo5yjnfkjik6fw32",
-   "nombre": "05/06 Barcelona Local",
-   "categoria": "Camisetas",
-   "precio": 26000,
-   "stock": {
-    "L": 1
-   },
-   "fotos": [
-    "barcelona-retro"
-   ]
+   ],
+   "grupo": "Real Sociedad"
   },
   {
    "id": "uruguay-visita",
@@ -546,47 +586,42 @@
    },
    "fotos": [
     "uruguay"
-   ]
+   ],
+   "grupo": "Uruguay"
   },
   {
-   "id": "zap-adidas-f50-league-fg-negro-amarillo",
-   "nombre": "Adidas F50 League FG",
-   "variante": "negro/amarillo",
+   "id": "zap-adidas-f50-league-blanco-rojo-amarillo",
+   "nombre": "Adidas F50 League",
+   "variante": "blanco/rojo/amarillo",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
-    "39": 1,
-    "40": 1,
-    "41,5": 1
+    "40,5": 1
    },
    "etiquetas": {
-    "39": "39 (US 7)",
-    "40": "40 (US 8)",
-    "41,5": "41,5 (US 9,5)"
+    "40,5": "40,5 (US 8,5)"
    },
    "fotos": [
-    "zap-f50-negro-amarillo"
-   ]
+    "zap-f50-blanco-rojo-amarillo"
+   ],
+   "grupo": "Adidas F50"
   },
   {
-   "id": "zap-adidas-f50-messi-league-fg-blanco-celeste-rosado",
-   "nombre": "Adidas F50 Messi League FG",
-   "variante": "blanco/celeste/rosado",
+   "id": "zap-adidas-f50-league-negro-total",
+   "nombre": "Adidas F50 League",
+   "variante": "negro total",
    "categoria": "Zapatos",
-   "precio": null,
+   "precio": 69990,
    "stock": {
-    "40,5": 1,
-    "41,5": 1,
-    "42": 1
+    "39": 1
    },
    "etiquetas": {
-    "40,5": "40,5 (US 8,5)",
-    "41,5": "41,5 (US 9,5)",
-    "42": "42 (US 10)"
+    "39": "39 (US 7)"
    },
    "fotos": [
-    "zap-f50-messi-league"
-   ]
+    "zap-f50-negro-total"
+   ],
+   "grupo": "Adidas F50"
   },
   {
    "id": "zap-adidas-f50-league-rosado-negro",
@@ -610,123 +645,84 @@
    },
    "fotos": [
     "zap-f50-rosado-negro"
-   ]
+   ],
+   "grupo": "Adidas F50"
   },
   {
-   "id": "zap-adidas-f50-league-blanco-rojo-amarillo",
-   "nombre": "Adidas F50 League",
-   "variante": "blanco/rojo/amarillo",
+   "id": "zap-adidas-f50-league-fg-negro-amarillo",
+   "nombre": "Adidas F50 League FG",
+   "variante": "negro/amarillo",
    "categoria": "Zapatos",
    "precio": 69990,
    "stock": {
-    "40,5": 1
-   },
-   "etiquetas": {
-    "40,5": "40,5 (US 8,5)"
-   },
-   "fotos": [
-    "zap-f50-blanco-rojo-amarillo"
-   ]
-  },
-  {
-   "id": "zap-adidas-f50-league-negro-total",
-   "nombre": "Adidas F50 League",
-   "variante": "negro total",
-   "categoria": "Zapatos",
-   "precio": 69990,
-   "stock": {
-    "39": 1
-   },
-   "etiquetas": {
-    "39": "39 (US 7)"
-   },
-   "fotos": [
-    "zap-f50-negro-total"
-   ]
-  },
-  {
-   "id": "zap-adidas-predator-league-ft-naranja-azul",
-   "nombre": "Adidas Predator League FT",
-   "variante": "naranja/azul",
-   "categoria": "Zapatos",
-   "precio": 69990,
-   "stock": {
-    "40,5": 1,
-    "41": 1,
-    "42": 1
-   },
-   "etiquetas": {
-    "40,5": "40,5 (US 8,5)",
-    "41": "41 (US 9)",
-    "42": "42 (US 10)"
-   },
-   "fotos": []
-  },
-  {
-   "id": "zap-adidas-predator-league-ft-rosado-negro",
-   "nombre": "Adidas Predator League FT",
-   "variante": "rosado/negro",
-   "categoria": "Zapatos",
-   "precio": 69990,
-   "stock": {
-    "40,5": 1,
+    "39": 1,
+    "40": 1,
     "41,5": 1
    },
    "etiquetas": {
-    "40,5": "40,5 (US 8,5)",
-    "41,5": "41,5 (US 9,5)"
-   },
-   "fotos": []
-  },
-  {
-   "id": "zap-adidas-predator-league-ft-blanco-rosado-amarillo",
-   "nombre": "Adidas Predator League FT",
-   "variante": "blanco/rosado/amarillo",
-   "categoria": "Zapatos",
-   "precio": 69990,
-   "stock": {
-    "40,5": 1
-   },
-   "etiquetas": {
-    "40,5": "40,5 (US 8,5)"
-   },
-   "fotos": [
-    "zap-predator-ft-blanco-rosado-amarillo"
-   ]
-  },
-  {
-   "id": "zap-adidas-predator-league-ft-gris-azul-amarillo",
-   "nombre": "Adidas Predator League FT",
-   "variante": "gris/azul/amarillo",
-   "categoria": "Zapatos",
-   "precio": 69990,
-   "stock": {
-    "41,5": 1
-   },
-   "etiquetas": {
+    "39": "39 (US 7)",
+    "40": "40 (US 8)",
     "41,5": "41,5 (US 9,5)"
    },
    "fotos": [
-    "zap-predator-ft-gris-azul-amarillo"
-   ]
+    "zap-f50-negro-amarillo"
+   ],
+   "grupo": "Adidas F50"
   },
   {
-   "id": "zap-adidas-predator-league-laceless-naranja-azul",
-   "nombre": "Adidas Predator League Laceless",
-   "variante": "naranja/azul",
+   "id": "zap-adidas-f50-messi-league-fg-blanco-celeste-rosado",
+   "nombre": "Adidas F50 Messi League FG",
+   "variante": "blanco/celeste/rosado",
    "categoria": "Zapatos",
    "precio": null,
    "stock": {
-    "41": 1,
+    "40,5": 1,
+    "41,5": 1,
     "42": 1
    },
    "etiquetas": {
-    "41": "41 (US 9)",
+    "40,5": "40,5 (US 8,5)",
+    "41,5": "41,5 (US 9,5)",
     "42": "42 (US 10)"
    },
    "fotos": [
-    "zap-predator-laceless-naranja-azul"
-   ]
+    "zap-f50-messi-league"
+   ],
+   "grupo": "Adidas F50"
+  },
+  {
+   "id": "zap-adidas-predator-league-azul-blanco-naranjo",
+   "nombre": "Adidas Predator League",
+   "variante": "azul/blanco/naranjo",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "41,5": 1
+   },
+   "etiquetas": {
+    "41,5": "41,5 (US 9,5)"
+   },
+   "fotos": [
+    "zap-predator-azul-blanco-naranjo"
+   ],
+   "grupo": "Adidas Predator"
+  },
+  {
+   "id": "zap-adidas-predator-league-negro",
+   "nombre": "Adidas Predator League",
+   "variante": "negro",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "40,5": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 8,5)"
+   },
+   "fotos": [
+    "zap-predator-negro"
+   ],
+   "grupo": "Adidas Predator"
   },
   {
    "id": "zap-adidas-predator-league-rojo-blanco",
@@ -744,14 +740,15 @@
    },
    "fotos": [
     "zap-predator-rojo-blanco"
-   ]
+   ],
+   "grupo": "Adidas Predator"
   },
   {
-   "id": "zap-adidas-predator-league-negro",
-   "nombre": "Adidas Predator League",
-   "variante": "negro",
+   "id": "zap-adidas-predator-league-ft-blanco-rosado-amarillo",
+   "nombre": "Adidas Predator League FT",
+   "variante": "blanco/rosado/amarillo",
    "categoria": "Zapatos",
-   "precio": null,
+   "precio": 69990,
    "stock": {
     "40,5": 1
    },
@@ -759,15 +756,16 @@
     "40,5": "40,5 (US 8,5)"
    },
    "fotos": [
-    "zap-predator-negro"
-   ]
+    "zap-predator-ft-blanco-rosado-amarillo"
+   ],
+   "grupo": "Adidas Predator"
   },
   {
-   "id": "zap-adidas-predator-league-azul-blanco-naranjo",
-   "nombre": "Adidas Predator League",
-   "variante": "azul/blanco/naranjo",
+   "id": "zap-adidas-predator-league-ft-gris-azul-amarillo",
+   "nombre": "Adidas Predator League FT",
+   "variante": "gris/azul/amarillo",
    "categoria": "Zapatos",
-   "precio": null,
+   "precio": 69990,
    "stock": {
     "41,5": 1
    },
@@ -775,8 +773,68 @@
     "41,5": "41,5 (US 9,5)"
    },
    "fotos": [
-    "zap-predator-azul-blanco-naranjo"
-   ]
+    "zap-predator-ft-gris-azul-amarillo"
+   ],
+   "grupo": "Adidas Predator"
+  },
+  {
+   "id": "zap-adidas-predator-league-ft-naranja-azul",
+   "nombre": "Adidas Predator League FT",
+   "variante": "naranja/azul",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "40,5": 1,
+    "41": 1,
+    "42": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 8,5)",
+    "41": "41 (US 9)",
+    "42": "42 (US 10)"
+   },
+   "fotos": [
+    "zap-predator-ft-naranja-azul"
+   ],
+   "grupo": "Adidas Predator"
+  },
+  {
+   "id": "zap-adidas-predator-league-ft-rosado-negro",
+   "nombre": "Adidas Predator League FT",
+   "variante": "rosado/negro",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "40,5": 1,
+    "41,5": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 8,5)",
+    "41,5": "41,5 (US 9,5)"
+   },
+   "fotos": [
+    "zap-predator-ft-rosado-negro"
+   ],
+   "grupo": "Adidas Predator"
+  },
+  {
+   "id": "zap-adidas-predator-league-laceless-naranja-azul",
+   "nombre": "Adidas Predator League Laceless",
+   "variante": "naranja/azul",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "41": 1,
+    "42": 1
+   },
+   "etiquetas": {
+    "41": "41 (US 9)",
+    "42": "42 (US 10)"
+   },
+   "fotos": [
+    "zap-predator-laceless-naranja-azul"
+   ],
+   "grupo": "Adidas Predator"
   },
   {
    "id": "zap-adidas-copa-pure-league-blanco-negro-rojo",
@@ -798,7 +856,25 @@
    },
    "fotos": [
     "zap-copa-pure"
-   ]
+   ],
+   "grupo": "Adidas Copa"
+  },
+  {
+   "id": "zap-nike-phantom-elite-rosado-blanco",
+   "nombre": "Nike Phantom Elite",
+   "variante": "rosado/blanco",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "40": 1
+   },
+   "etiquetas": {
+    "40": "40 (US 7)"
+   },
+   "fotos": [
+    "zap-phantom-elite-rosado-blanco"
+   ],
+   "grupo": "Nike Phantom"
   },
   {
    "id": "zap-nike-phantom-gx-2-academy-azul-marino-coral",
@@ -816,39 +892,8 @@
    },
    "fotos": [
     "zap-phantom-gx2-academy"
-   ]
-  },
-  {
-   "id": "zap-nike-phantom-elite-rosado-blanco",
-   "nombre": "Nike Phantom Elite",
-   "variante": "rosado/blanco",
-   "categoria": "Zapatos",
-   "precio": null,
-   "stock": {
-    "40": 1
-   },
-   "etiquetas": {
-    "40": "40 (US 7)"
-   },
-   "fotos": [
-    "zap-phantom-elite-rosado-blanco"
-   ]
-  },
-  {
-   "id": "zap-nike-mercurial-vapor-elite-rojo-dorado",
-   "nombre": "Nike Mercurial Vapor Elite",
-   "variante": "rojo/dorado",
-   "categoria": "Zapatos",
-   "precio": null,
-   "stock": {
-    "42,5": 1
-   },
-   "etiquetas": {
-    "42,5": "42,5 (US 9)"
-   },
-   "fotos": [
-    "zap-mercurial-vapor-elite"
-   ]
+   ],
+   "grupo": "Nike Phantom"
   },
   {
    "id": "zap-nike-mercurial-cr7-rojo-plateado",
@@ -864,7 +909,25 @@
    },
    "fotos": [
     "zap-mercurial-cr7"
-   ]
+   ],
+   "grupo": "Nike Mercurial"
+  },
+  {
+   "id": "zap-nike-mercurial-vapor-elite-rojo-dorado",
+   "nombre": "Nike Mercurial Vapor Elite",
+   "variante": "rojo/dorado",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "42,5": 1
+   },
+   "etiquetas": {
+    "42,5": "42,5 (US 9)"
+   },
+   "fotos": [
+    "zap-mercurial-vapor-elite"
+   ],
+   "grupo": "Nike Mercurial"
   }
  ]
 }
