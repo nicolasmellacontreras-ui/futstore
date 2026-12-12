@@ -48,7 +48,7 @@
   .foto{height:160px;display:grid;place-items:center;font-family:var(--titulo);font-size:3rem;font-weight:900;font-style:italic;color:#fff;text-shadow:0 0 20px #fff9;border-bottom:1px solid var(--linea)}
   .info{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
   .info small{color:var(--cian);text-transform:uppercase;letter-spacing:.18em;font-size:.72rem}
-  .info h3{line-height:1.25;font-size:1.15rem;text-transform:uppercase}
+  .info h3{line-height:1.25;font-size:1.15rem;text-transform:uppercase;overflow-wrap:anywhere}
   .versiones{display:flex;gap:6px;flex-wrap:wrap}
   .versiones button{padding:4px 10px;font-size:.78rem}
   .precio{font-size:1.35rem;font-weight:800;margin-top:auto;color:var(--lima)}
@@ -189,7 +189,7 @@
   // Los productos salen de productos.json (generado desde el stock de Caja FUT).
   // Solo aparecen los que tienen stock y foto; cada talla muestra lo que queda.
   const adaptar = p => ({nombre:p.nombre, categoria:p.categoria, precio:p.precio, stock:p.stock,
-    fotos:{"":p.fotos}, versiones:null, opciones:{Talla:Object.keys(p.stock)}});
+    fotos:{"":p.fotos}, etiquetas:p.etiquetas || {}, versiones:null, opciones:{Talla:Object.keys(p.stock)}});
   function iniciar(ITEMS){
   const plata = n => n === null ? "Consultar precio" : "$" + n.toLocaleString("es-CL");
   const COLORES = ["#0f5c4a,#0a1830","#5b2a9d,#0a1830","#0b5f8a,#0a1830","#8a1f5c,#0a1830","#9a4a12,#0a1830","#2b3fb0,#0a1830"];
@@ -250,7 +250,7 @@
     selector.setAttribute("aria-label", etiqueta + " de " + item.nombre);
     selector.append(new Option("Elige " + etiqueta.toLowerCase(), ""), ...valores.map(v => {
       const q = item.stock ? item.stock[v] : 0;
-      const talla = /^\d+$/.test(v) && item.categoria !== "Zapatos" ? v + " (niño)" : v;
+      const talla = (item.etiquetas && item.etiquetas[v]) || (/^\d+$/.test(v) && item.categoria !== "Zapatos" ? v + " (niño)" : v);
       return new Option(q === 1 ? talla + " · última unidad" : q > 1 && q <= 3 ? talla + " · quedan " + q : talla, v);
     }));
 

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "productos": [
   {
    "id": "8q2yu4ujg6zu6aomcprk",
@@ -10,7 +10,7 @@
     "S": 3,
     "M": 3,
     "L": 1,
-    "XL": 2,
+    "XL": 1,
     "2XL": 1,
     "3XL": 1,
     "4XL": 1
@@ -57,29 +57,12 @@
    "precio": 24000,
    "stock": {
     "M": 1,
-    "L": 1,
     "XL": 1,
     "2XL": 1,
     "16": 1
    },
    "fotos": [
     "boca-local"
-   ]
-  },
-  {
-   "id": "26-27-real-madrid-local",
-   "nombre": "26/27 Real Madrid Local",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "S": 1,
-    "M": 1,
-    "L": 1,
-    "XL": 1,
-    "2XL": 1
-   },
-   "fotos": [
-    "realmadrid-local"
    ]
   },
   {
@@ -94,6 +77,21 @@
    },
    "fotos": [
     "udechile-visita"
+   ]
+  },
+  {
+   "id": "26-27-real-madrid-local",
+   "nombre": "26/27 Real Madrid Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "S": 1,
+    "M": 1,
+    "XL": 1,
+    "2XL": 1
+   },
+   "fotos": [
+    "realmadrid-local"
    ]
   },
   {
@@ -382,19 +380,6 @@
    ]
   },
   {
-   "id": "ngcxi3t6iypwupxul3ts",
-   "nombre": "2026 Colo Colo Local",
-   "categoria": "Camisetas",
-   "precio": 24000,
-   "stock": {
-    "14": 2
-   },
-   "fotos": [
-    "colocolo-local",
-    "colocolo-local-espalda"
-   ]
-  },
-  {
    "id": "benfica",
    "nombre": "Benfica",
    "categoria": "Camisetas",
@@ -503,6 +488,19 @@
    ]
   },
   {
+   "id": "ngcxi3t6iypwupxul3ts",
+   "nombre": "2026 Colo Colo Local",
+   "categoria": "Camisetas",
+   "precio": 24000,
+   "stock": {
+    "14": 1
+   },
+   "fotos": [
+    "colocolo-local",
+    "colocolo-local-espalda"
+   ]
+  },
+  {
    "id": "real-madrid-naranja",
    "nombre": "Real Madrid Naranja",
    "categoria": "Camisetas",
@@ -549,6 +547,274 @@
    "fotos": [
     "uruguay"
    ]
+  },
+  {
+   "id": "zap-adidas-f50-league-fg-negro-amarillo",
+   "nombre": "Adidas F50 League FG negro/amarillo",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "39": 1,
+    "40": 1,
+    "41,5": 1
+   },
+   "etiquetas": {
+    "39": "39 (US 7)",
+    "40": "40 (US 8)",
+    "41,5": "41,5 (US 9,5)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-f50-messi-league-fg-blanco-celeste-rosado",
+   "nombre": "Adidas F50 Messi League FG blanco/celeste/rosado",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "40,5": 1,
+    "41,5": 1,
+    "42": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 8,5)",
+    "41,5": "41,5 (US 9,5)",
+    "42": "42 (US 10)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-f50-league-rosado-negro",
+   "nombre": "Adidas F50 League rosado/negro",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "39": 1,
+    "41": 1,
+    "42": 1,
+    "43": 1,
+    "44": 1
+   },
+   "etiquetas": {
+    "39": "39 (US 7)",
+    "41": "41 (US 9)",
+    "42": "42 (US 10)",
+    "43": "43 (US 11)",
+    "44": "44 (US 12)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-f50-league-blanco-rojo-amarillo",
+   "nombre": "Adidas F50 League blanco/rojo/amarillo",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "40,5": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 8,5)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-f50-league-negro-total",
+   "nombre": "Adidas F50 League negro total",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "39": 1
+   },
+   "etiquetas": {
+    "39": "39 (US 7)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-predator-league-ft-naranja-azul",
+   "nombre": "Adidas Predator League FT naranja/azul",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "40,5": 1,
+    "41": 1,
+    "42": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 8,5)",
+    "41": "41 (US 9)",
+    "42": "42 (US 10)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-predator-league-ft-rosado-negro",
+   "nombre": "Adidas Predator League FT rosado/negro",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "40,5": 1,
+    "41,5": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 8,5)",
+    "41,5": "41,5 (US 9,5)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-predator-league-ft-blanco-rosado-amarillo",
+   "nombre": "Adidas Predator League FT blanco/rosado/amarillo",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "40,5": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 8,5)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-predator-league-ft-gris-azul-amarillo",
+   "nombre": "Adidas Predator League FT gris/azul/amarillo",
+   "categoria": "Zapatos",
+   "precio": 69990,
+   "stock": {
+    "41,5": 1
+   },
+   "etiquetas": {
+    "41,5": "41,5 (US 9,5)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-predator-league-laceless-naranja-azul",
+   "nombre": "Adidas Predator League Laceless naranja/azul",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "41": 1,
+    "42": 1
+   },
+   "etiquetas": {
+    "41": "41 (US 9)",
+    "42": "42 (US 10)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-predator-league-rojo-blanco",
+   "nombre": "Adidas Predator League rojo/blanco",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "41,5": 1,
+    "43": 1
+   },
+   "etiquetas": {
+    "41,5": "41,5 (US 9,5)",
+    "43": "43 (US 11)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-predator-league-negro",
+   "nombre": "Adidas Predator League negro",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "40,5": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 8,5)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-predator-league-azul-blanco-naranjo",
+   "nombre": "Adidas Predator League azul/blanco/naranjo",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "41,5": 1
+   },
+   "etiquetas": {
+    "41,5": "41,5 (US 9,5)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-adidas-copa-pure-league-blanco-negro-rojo",
+   "nombre": "Adidas Copa Pure League blanco/negro/rojo",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "40": 1,
+    "40,5": 1,
+    "41": 1,
+    "43": 1
+   },
+   "etiquetas": {
+    "40": "40 (US 8)",
+    "40,5": "40,5 (US 8,5)",
+    "41": "41 (US 9)",
+    "43": "43 (US 11)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-nike-phantom-gx-2-academy-azul-marino-coral",
+   "nombre": "Nike Phantom GX 2 Academy azul marino/coral",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "40,5": 1,
+    "41": 1
+   },
+   "etiquetas": {
+    "40,5": "40,5 (US 7,5)",
+    "41": "41 (US 8)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-nike-phantom-elite-rosado-blanco",
+   "nombre": "Nike Phantom Elite rosado/blanco",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "40": 1
+   },
+   "etiquetas": {
+    "40": "40 (US 7)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-nike-mercurial-vapor-elite-rojo-dorado",
+   "nombre": "Nike Mercurial Vapor Elite rojo/dorado",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "42,5": 1
+   },
+   "etiquetas": {
+    "42,5": "42,5 (US 9)"
+   },
+   "fotos": []
+  },
+  {
+   "id": "zap-nike-mercurial-cr7-rojo-plateado",
+   "nombre": "Nike Mercurial CR7 rojo/plateado",
+   "categoria": "Zapatos",
+   "precio": null,
+   "stock": {
+    "42": 1
+   },
+   "etiquetas": {
+    "42": "42 (US 8,5)"
+   },
+   "fotos": []
   }
  ]
 }
