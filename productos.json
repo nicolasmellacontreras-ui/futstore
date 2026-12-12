@@ -563,7 +563,9 @@
     "40": "40 (US 8)",
     "41,5": "41,5 (US 9,5)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-f50-negro-amarillo"
+   ]
   },
   {
    "id": "zap-adidas-f50-messi-league-fg-blanco-celeste-rosado",
@@ -580,7 +582,9 @@
     "41,5": "41,5 (US 9,5)",
     "42": "42 (US 10)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-f50-messi-league"
+   ]
   },
   {
    "id": "zap-adidas-f50-league-rosado-negro",
@@ -601,7 +605,9 @@
     "43": "43 (US 11)",
     "44": "44 (US 12)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-f50-rosado-negro"
+   ]
   },
   {
    "id": "zap-adidas-f50-league-blanco-rojo-amarillo",
@@ -614,7 +620,9 @@
    "etiquetas": {
     "40,5": "40,5 (US 8,5)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-f50-blanco-rojo-amarillo"
+   ]
   },
   {
    "id": "zap-adidas-f50-league-negro-total",
@@ -627,7 +635,9 @@
    "etiquetas": {
     "39": "39 (US 7)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-f50-negro-total"
+   ]
   },
   {
    "id": "zap-adidas-predator-league-ft-naranja-azul",
@@ -672,7 +682,9 @@
    "etiquetas": {
     "40,5": "40,5 (US 8,5)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-predator-ft-blanco-rosado-amarillo"
+   ]
   },
   {
    "id": "zap-adidas-predator-league-ft-gris-azul-amarillo",
@@ -685,7 +697,9 @@
    "etiquetas": {
     "41,5": "41,5 (US 9,5)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-predator-ft-gris-azul-amarillo"
+   ]
   },
   {
    "id": "zap-adidas-predator-league-laceless-naranja-azul",
@@ -700,7 +714,9 @@
     "41": "41 (US 9)",
     "42": "42 (US 10)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-predator-laceless-naranja-azul"
+   ]
   },
   {
    "id": "zap-adidas-predator-league-rojo-blanco",
@@ -715,7 +731,9 @@
     "41,5": "41,5 (US 9,5)",
     "43": "43 (US 11)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-predator-rojo-blanco"
+   ]
   },
   {
    "id": "zap-adidas-predator-league-negro",
@@ -728,7 +746,9 @@
    "etiquetas": {
     "40,5": "40,5 (US 8,5)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-predator-negro"
+   ]
   },
   {
    "id": "zap-adidas-predator-league-azul-blanco-naranjo",
@@ -741,7 +761,9 @@
    "etiquetas": {
     "41,5": "41,5 (US 9,5)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-predator-azul-blanco-naranjo"
+   ]
   },
   {
    "id": "zap-adidas-copa-pure-league-blanco-negro-rojo",
@@ -760,7 +782,9 @@
     "41": "41 (US 9)",
     "43": "43 (US 11)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-copa-pure"
+   ]
   },
   {
    "id": "zap-nike-phantom-gx-2-academy-azul-marino-coral",
@@ -775,7 +799,9 @@
     "40,5": "40,5 (US 7,5)",
     "41": "41 (US 8)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-phantom-gx2-academy"
+   ]
   },
   {
    "id": "zap-nike-phantom-elite-rosado-blanco",
@@ -788,7 +814,9 @@
    "etiquetas": {
     "40": "40 (US 7)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-phantom-elite-rosado-blanco"
+   ]
   },
   {
    "id": "zap-nike-mercurial-vapor-elite-rojo-dorado",
@@ -801,7 +829,9 @@
    "etiquetas": {
     "42,5": "42,5 (US 9)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-mercurial-vapor-elite"
+   ]
   },
   {
    "id": "zap-nike-mercurial-cr7-rojo-plateado",
@@ -814,7 +844,9 @@
    "etiquetas": {
     "42": "42 (US 8,5)"
    },
-   "fotos": []
+   "fotos": [
+    "zap-mercurial-cr7"
+   ]
   }
  ]
 }

@@ -48,7 +48,7 @@
   .foto{height:160px;display:grid;place-items:center;font-family:var(--titulo);font-size:3rem;font-weight:900;font-style:italic;color:#fff;text-shadow:0 0 20px #fff9;border-bottom:1px solid var(--linea)}
   .info{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
   .info small{color:var(--cian);text-transform:uppercase;letter-spacing:.18em;font-size:.72rem}
-  .info h3{line-height:1.25;font-size:1.15rem;text-transform:uppercase;overflow-wrap:anywhere}
+  .info h3{line-height:1.25;font-size:1.15rem;text-transform:uppercase;overflow-wrap:break-word}
   .versiones{display:flex;gap:6px;flex-wrap:wrap}
   .versiones button{padding:4px 10px;font-size:.78rem}
   .precio{font-size:1.35rem;font-weight:800;margin-top:auto;color:var(--lima)}
@@ -67,6 +67,7 @@
   @media (max-width:640px){nav a{display:none}header .ancho{flex-wrap:nowrap}.hero{padding:56px 0 80px}}
   .foto.con-foto{height:auto;aspect-ratio:10/13;position:relative}
   .foto img{width:100%;height:100%;object-fit:cover}
+  .foto.con-foto.ancha{aspect-ratio:4/3}
   .foto span{position:absolute;right:8px;bottom:8px;background:#05080fd0;color:var(--cian);font:600 .75rem var(--cuerpo);font-style:normal;text-shadow:none;padding:3px 8px;text-transform:uppercase}
   .wsp{position:fixed;right:18px;bottom:18px;z-index:6;display:flex;align-items:center;gap:8px;background:#25d366;color:#04200f;font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:14px 20px;border-radius:999px;box-shadow:0 0 22px #25d36699}
   .wsp:hover{filter:brightness(1.1)}
@@ -211,7 +212,7 @@
     const foto = crear("div", ICONOS[item.categoria] || iniciales || item.nombre[0], "foto");
     foto.style.background = "linear-gradient(135deg," + COLORES[i % COLORES.length] + ")";
     const info = crear("div", "", "info");
-    info.append(crear("small", item.categoria), crear("h3", item.nombre));
+    info.append(crear("small", item.categoria), crear("h3", item.nombre.replace(/\//g, "/\u200b")));
 
     let version = item.versiones ? (item.versiones.find(v => item.fotos && item.fotos[v]) || item.versiones[0]) : "";
     let vista = 0;
@@ -219,6 +220,7 @@
     function pintarFoto(){
       const lista = (item.fotos && item.fotos[version]) || [];
       foto.classList.toggle("con-foto", lista.length > 0);
+      foto.classList.toggle("ancha", item.categoria === "Zapatos");
       foto.style.cursor = lista.length > 1 ? "pointer" : "";
       if (!lista.length){ foto.replaceChildren(marca); foto.style.background = fondo; return; }
       const img = crear("img");
